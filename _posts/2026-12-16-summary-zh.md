@@ -5,112 +5,139 @@ date: 2026-12-16
 lang: zh
 ---
 
-> 从 1973 条内容中按规则筛选出 28 条重要资讯。
+> 从 1109 条内容中按规则筛选出 29 条重要资讯。
 
 ---
 
-1. [Gemini Agent](#item-1) ⭐️ 8.9/10
-2. [GPT-6.3 Astra is a beast at video creation and 3D modeling](#item-2) ⭐️ 8.3/10
-3. [Wait till AI turns its attention to papers in the humanities and social sciences](#item-3) ⭐️ 8.2/10
-4. [AI use is accelerating. So is the gap between companies.](#item-4) ⭐️ 8.2/10
-5. [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](#item-5) ⭐️ 8.2/10
-6. [Is insurance the answer?](#item-6) ⭐️ 8.2/10
-7. [modelcontextprotocol/registry released v1.8.33](#item-7) ⭐️ 8.1/10
-8. [modelcontextprotocol/registry released v1.8.32](#item-8) ⭐️ 8.1/10
-9. [Building Robust and Domain-Adapted Tabular Foundation Models](#item-9) ⭐️ 8.0/10
-10. [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](#item-10) ⭐️ 8.0/10
-11. [Verification of the Alpöge–Anonymous–Claude Lean Proofs](#item-11) ⭐️ 7.9/10
-12. [(AINews) OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use](#item-12) ⭐️ 7.9/10
-13. [langchain-ai/langgraph released checkpointconformance==0.0.3](#item-13) ⭐️ 7.7/10
-14. [langchain-ai/langgraph released checkpoint==4.4.0](#item-14) ⭐️ 7.7/10
-15. [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](#item-15) ⭐️ 7.7/10
-16. [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](#item-16) ⭐️ 7.6/10
-17. [ollama/ollama released v0.40.23-rc0](#item-17) ⭐️ 7.4/10
-18. [ggml-org/llama.cpp released b13335](#item-18) ⭐️ 7.4/10
-19. [ggml-org/llama.cpp released b13334](#item-19) ⭐️ 7.4/10
-20. [ggml-org/llama.cpp released b13333](#item-20) ⭐️ 7.4/10
-21. [Quoting Sarah Drasner](#item-21) ⭐️ 7.4/10
-22. [sqlite-utils 4.4](#item-22) ⭐️ 7.4/10
-23. [google-gemini/gemini-cli released v0.75.0-nightly.20261215.ga637190d5](#item-23) ⭐️ 7.3/10
-24. [google-gemini/gemini-cli released v0.74.0-preview.1](#item-24) ⭐️ 7.3/10
-25. [COOP$^2$: Defining, Observing, and Repairing Cooperation in LLM Multi-Agent Systems](#item-25) ⭐️ 7.0/10
-26. [ProvenanceGuard: Source-Aware Factuality Verification for MCP-Based LLM Agents](#item-26) ⭐️ 7.0/10
-27. [Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving](#item-27) ⭐️ 7.0/10
+1. [microsoft/agent-framework released python-1.28.0](#item-1) ⭐️ 8.3/10
+2. [Gemini Decision 2](#item-2) ⭐️ 8.3/10
+3. [Go Contributions in the LLM Era](#item-3) ⭐️ 8.3/10
+4. [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](#item-4) ⭐️ 8.3/10
+5. [datasette-agent-sandbox-sprites 0.1a0](#item-5) ⭐️ 8.3/10
+6. [Researcher releases iOS zero-day after no response from Apple](#item-6) ⭐️ 8.2/10
+7. [We call upon Congress to protect open source and open-weight A.I.](#item-7) ⭐️ 8.2/10
+8. [The judgement bubble](#item-8) ⭐️ 8.2/10
+9. [Dynamic Weird Machine Programming](#item-9) ⭐️ 8.2/10
+10. [modelcontextprotocol/registry released v1.8.33](#item-10) ⭐️ 8.1/10
+11. [modelcontextprotocol/registry released v1.8.32](#item-11) ⭐️ 8.1/10
+12. [google-gemini/gemini-cli released v0.74.0](#item-12) ⭐️ 8.1/10
+13. [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](#item-13) ⭐️ 8.0/10
+14. [Building Robust and Domain-Adapted Tabular Foundation Models](#item-14) ⭐️ 8.0/10
+15. [(AINews) GPT-6.3 Unshreds Paper and Shreds Minds](#item-15) ⭐️ 8.0/10
+16. [Way faster lossless compression with LLMs](#item-16) ⭐️ 7.9/10
+17. [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](#item-17) ⭐️ 7.9/10
+18. [langchain-ai/langgraph released cli==0.5.2](#item-18) ⭐️ 7.7/10
+19. [Merge pull request #23260 from andronaft/add-poolpro-mcp](#item-19) ⭐️ 7.7/10
+20. [Add poolpro-mcp](#item-20) ⭐️ 7.7/10
+21. [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](#item-21) ⭐️ 7.6/10
+22. [ggml-org/llama.cpp released b13363](#item-22) ⭐️ 7.4/10
+23. [ggml-org/llama.cpp released b13362](#item-23) ⭐️ 7.4/10
+24. [ggml-org/llama.cpp released b13361](#item-24) ⭐️ 7.4/10
+25. [google-gemini/gemini-cli released v0.76.0-nightly.20261216.g92fd5619b](#item-25) ⭐️ 7.3/10
+26. [google-gemini/gemini-cli released v0.75.0-preview.0](#item-26) ⭐️ 7.3/10
+27. [Can AI models think creatively? Scientists fed them fake universes to find out](#item-27) ⭐️ 7.2/10
 28. [SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling](#item-28) ⭐️ 7.0/10
+29. [SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents](#item-29) ⭐️ 7.0/10
 
 ---
 
 <a id="item-1"></a>
-## [Gemini Agent](https://gemini.google/overview/agent/) ⭐️ 8.9/10
+## [microsoft/agent-framework released python-1.28.0](https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0) ⭐️ 8.3/10
 
-原文摘要：Gemini Agent
+原文摘要：### Added - **agent-framework-foundry**, **agent-framework-foundry-hosting-a2a**: Use `FoundryToolbox` without installing a protocol host. Install the optional A2A package to serve agents and workflows over A2A (#10759). - **agent-framework-openai**: Preserve native file-search and web-search history for replay...
 
-hackernews · asdfologist · Dec 14, 17:12 · [社区讨论](https://news.ycombinator.com/item?id=50893169)
+github · eavanvalkenburg · Dec 15, 19:38
 
-**社区讨论**: 社区热度 599，讨论 296 条。
+**背景**: 项目 microsoft/agent-framework 发布 python-1.28.0。
 
-**标签**: `#agent`, `#model`
+**标签**: `#agent`, `#open-source`
 
 ---
 
 <a id="item-2"></a>
-## [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) ⭐️ 8.3/10
+## [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) ⭐️ 8.3/10
 
-原文摘要：GPT-6.3 Astra is a beast at video creation and 3D modeling
+原文摘要：https://artificialanalysis.ai/evaluations/artificial-analysi...
 
-hackernews · bigwheels · Dec 15, 00:41 · [社区讨论](https://news.ycombinator.com/item?id=50899404)
+hackernews · ravenical · Dec 15, 22:07 · [社区讨论](https://news.ycombinator.com/item?id=50911482)
 
-**社区讨论**: 社区热度 805，讨论 379 条。
+**社区讨论**: 社区热度 423，讨论 122 条。
 
 **标签**: `#model`
 
 ---
 
 <a id="item-3"></a>
-## [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160) ⭐️ 8.2/10
+## [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) ⭐️ 8.3/10
 
-原文摘要：Wait till AI turns its attention to papers in the humanities and social sciences
+原文摘要：Go Contributions in the LLM Era
 
-hackernews · ilamont · Dec 14, 18:25 · [社区讨论](https://news.ycombinator.com/item?id=50894420)
+hackernews · technics256 · Dec 15, 14:53 · [社区讨论](https://news.ycombinator.com/item?id=50905666)
 
-**社区讨论**: 社区热度 283，讨论 442 条。
+**社区讨论**: 社区热度 437，讨论 153 条。
 
-**标签**: `#research`
+**标签**: `#model`
 
 ---
 
 <a id="item-4"></a>
-## [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) ⭐️ 8.2/10
+## [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) ⭐️ 8.3/10
 
-原文摘要：Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
+原文摘要：Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back in January . I've been looking for ways to add sandboxed code execution to Datasette Agent , to...
 
-rss · OpenAI News · Dec 15, 06:00
+rss · Simon Willison · Dec 15, 23:54
 
-**背景**: 来自 OpenAI News 的最新内容。
+**背景**: 来自 Simon Willison 的最新内容。
 
-**标签**: `#frontier-labs`
+**标签**: `#agent`, `#research`, `#ai-engineering`
 
 ---
 
 <a id="item-5"></a>
-## [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026) ⭐️ 8.2/10
+## [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/) ⭐️ 8.3/10
 
-原文摘要：Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
+原文摘要：Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 . See today's video demo for details. Tags: datasette-agent , datasette , fly , sandboxing
 
-rss · OpenAI News · Dec 14, 20:00
+rss · Simon Willison · Dec 15, 22:58
 
-**背景**: 来自 OpenAI News 的最新内容。
+**背景**: 来自 Simon Willison 的最新内容。
 
-**标签**: `#frontier-labs`
+**标签**: `#agent`, `#research`, `#ai-engineering`
 
 ---
 
 <a id="item-6"></a>
-## [Is insurance the answer?](https://openai.com/index/is-insurance-the-answer) ⭐️ 8.2/10
+## [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) ⭐️ 8.2/10
 
-原文摘要：Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
+原文摘要：Researcher releases iOS zero-day after no response from Apple
 
-rss · OpenAI News · Dec 14, 18:00
+hackernews · edent · Dec 15, 16:03 · [社区讨论](https://news.ycombinator.com/item?id=50906571)
+
+**社区讨论**: 社区热度 2186，讨论 1087 条。
+
+**标签**: `#open-source`
+
+---
+
+<a id="item-7"></a>
+## [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) ⭐️ 8.2/10
+
+原文摘要：https://web.archive.org/web/20261216004833/https://openintel...
+
+hackernews · blueSky1989 · Dec 16, 00:36 · [社区讨论](https://news.ycombinator.com/item?id=50913048)
+
+**社区讨论**: 社区热度 802，讨论 274 条。
+
+**标签**: `#open-source`
+
+---
+
+<a id="item-8"></a>
+## [The judgement bubble](https://openai.com/index/the-judgement-bubble) ⭐️ 8.2/10
+
+原文摘要：Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
+
+rss · OpenAI News · Dec 15, 18:00
 
 **背景**: 来自 OpenAI News 的最新内容。
 
@@ -118,7 +145,20 @@ rss · OpenAI News · Dec 14, 18:00
 
 ---
 
-<a id="item-7"></a>
+<a id="item-9"></a>
+## [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) ⭐️ 8.2/10
+
+原文摘要：OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+
+rss · OpenAI News · Dec 15, 18:00
+
+**背景**: 来自 OpenAI News 的最新内容。
+
+**标签**: `#frontier-labs`
+
+---
+
+<a id="item-10"></a>
 ## [modelcontextprotocol/registry released v1.8.33](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.33) ⭐️ 8.1/10
 
 原文摘要：## What's Changed * Promote registry v1.8.32 with verified moderation previews by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2004 * Add opt-in moderation rules, signed sweep history and guarded recovery by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2005 **Full...
@@ -131,7 +171,7 @@ github · rdimitrov · Dec 15, 13:57
 
 ---
 
-<a id="item-8"></a>
+<a id="item-11"></a>
 ## [modelcontextprotocol/registry released v1.8.32](https://github.com/modelcontextprotocol/registry/releases/tag/v1.8.32) ⭐️ 8.1/10
 
 原文摘要：## What's Changed * Promote registry v1.8.31 and share the production AI Catalog snapshot by @rdimitrov in https://github.com/modelcontextprotocol/registry/pull/2001 * Track AI Catalog downloads, bandwidth, latency and cache revalidation at the gateway by @rdimitrov in...
@@ -144,7 +184,33 @@ github · rdimitrov · Dec 15, 11:39
 
 ---
 
-<a id="item-9"></a>
+<a id="item-12"></a>
+## [google-gemini/gemini-cli released v0.74.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0) ⭐️ 8.1/10
+
+原文摘要：## What's Changed * fix(core): add a time limit to web search and stop retries on abort by @sanvisasanapuri in https://github.com/google-gemini/gemini-cli/pull/30415 * refactor(docker): ship bundled CLI on clean multi-stage Node 22 runtime by @DavidAPierce in https://github.com/google-gemini/gemini-cli/pull/30601 *...
+
+github · gemini-cli-robot · Dec 15, 21:16
+
+**背景**: 项目 google-gemini/gemini-cli 发布 v0.74.0。
+
+**标签**: `#model`, `#open-source`
+
+---
+
+<a id="item-13"></a>
+## [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) ⭐️ 8.0/10
+
+原文摘要：NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
+
+rss · Hugging Face Blog · Dec 15, 18:00
+
+**背景**: 来自 Hugging Face Blog 的最新内容。
+
+**标签**: `#model`, `#open-source`
+
+---
+
+<a id="item-14"></a>
 ## [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm) ⭐️ 8.0/10
 
 原文摘要：Building Robust and Domain-Adapted Tabular Foundation Models
@@ -157,38 +223,38 @@ rss · Hugging Face Blog · Dec 15, 15:13
 
 ---
 
-<a id="item-10"></a>
-## [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small) ⭐️ 8.0/10
+<a id="item-15"></a>
+## [(AINews) GPT-6.3 Unshreds Paper and Shreds Minds](https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/) ⭐️ 8.0/10
 
-原文摘要：Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB
+原文摘要：December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?
 
-rss · Hugging Face Blog · Dec 15, 00:00
+rss · Latent Space · Dec 16, 05:10
 
-**背景**: 来自 Hugging Face Blog 的最新内容。
+**背景**: 来自 Latent Space 的最新内容。
 
-**标签**: `#model`, `#open-source`
+**标签**: `#model`, `#research`, `#ai-industry`
 
 ---
 
-<a id="item-11"></a>
-## [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) ⭐️ 7.9/10
+<a id="item-16"></a>
+## [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) ⭐️ 7.9/10
 
-原文摘要：Verification of the Alpöge–Anonymous–Claude Lean Proofs
+原文摘要：Way faster lossless compression with LLMs
 
-hackernews · slopinthebag · Dec 15, 00:05 · [社区讨论](https://news.ycombinator.com/item?id=50899093)
+hackernews · fzliu · Dec 16, 01:42 · [社区讨论](https://news.ycombinator.com/item?id=50913660)
 
-**社区讨论**: 社区热度 141，讨论 127 条。
+**社区讨论**: 社区热度 135，讨论 66 条。
 
 **标签**: `#model`
 
 ---
 
-<a id="item-12"></a>
-## [(AINews) OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/) ⭐️ 7.9/10
+<a id="item-17"></a>
+## [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](https://latent.space/p/harbor/) ⭐️ 7.9/10
 
-原文摘要：December 14, 2026 — What changes when you and the model can use the same Mac at the same time?
+原文摘要：How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...
 
-rss · Latent Space · Dec 15, 07:03
+rss · Latent Space · Dec 15, 21:51
 
 **背景**: 来自 Latent Space 的最新内容。
 
@@ -196,46 +262,46 @@ rss · Latent Space · Dec 15, 07:03
 
 ---
 
-<a id="item-13"></a>
-## [langchain-ai/langgraph released checkpointconformance==0.0.3](https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3) ⭐️ 7.7/10
+<a id="item-18"></a>
+## [langchain-ai/langgraph released cli==0.5.2](https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2) ⭐️ 7.7/10
 
-原文摘要：Initial release
+原文摘要：Changes since cli==0.5.1 * release(cli): 0.5.2 (#10190) * fix(cli): patch minimatch in JavaScript examples (#10178) * chore(cli): add deprecation warning for`langgraph up` and billing notice (#10110)
 
-github · github-actions[bot] · Dec 14, 23:05
+github · github-actions[bot] · Dec 15, 17:57
 
-**背景**: 项目 langchain-ai/langgraph 发布 checkpointconformance==0.0.3。
-
-**标签**: `#open-source`
-
----
-
-<a id="item-14"></a>
-## [langchain-ai/langgraph released checkpoint==4.4.0](https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0) ⭐️ 7.7/10
-
-原文摘要：Changes since checkpoint==4.3.2 * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty group across 1 directory (#10052) * chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116) * chore(deps-dev): bump...
-
-github · github-actions[bot] · Dec 14, 22:29
-
-**背景**: 项目 langchain-ai/langgraph 发布 checkpoint==4.4.0。
+**背景**: 项目 langchain-ai/langgraph 发布 cli==0.5.2。
 
 **标签**: `#open-source`
 
 ---
 
-<a id="item-15"></a>
-## [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) ⭐️ 7.7/10
+<a id="item-19"></a>
+## [Merge pull request #23260 from andronaft/add-poolpro-mcp](https://github.com/punkpeye/awesome-mcp-servers/commit/1aeff93b410becd3426486418226b1b376b88a30) ⭐️ 7.7/10
 
-原文摘要：Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - "extract columns" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate...
+原文摘要：Merge pull request #23260 from andronaft/add-poolpro-mcp Add poolpro-mcp
 
-rss · Simon Willison · Dec 14, 23:52
+rss · Awesome MCP Servers · Dec 15, 23:37
 
-**背景**: 来自 Simon Willison 的最新内容。
+**背景**: 来自 Awesome MCP Servers 的最新内容。
 
-**标签**: `#research`, `#ai-engineering`
+**标签**: `#mcp`
 
 ---
 
-<a id="item-16"></a>
+<a id="item-20"></a>
+## [Add poolpro-mcp](https://github.com/punkpeye/awesome-mcp-servers/commit/0e7b51c0304e7bc829b79f3895968822246f90a0) ⭐️ 7.7/10
+
+原文摘要：Add poolpro-mcp Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+
+rss · Awesome MCP Servers · Dec 15, 22:53
+
+**背景**: 来自 Awesome MCP Servers 的最新内容。
+
+**标签**: `#mcp`
+
+---
+
+<a id="item-21"></a>
 ## [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) ⭐️ 7.6/10
 
 原文摘要：Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation
@@ -248,155 +314,103 @@ rss · Hugging Face Blog · Dec 15, 15:47
 
 ---
 
-<a id="item-17"></a>
-## [ollama/ollama released v0.40.23-rc0](https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0) ⭐️ 7.4/10
-
-原文摘要：## What's Changed * docs: add 5 additional errors and improve context by @anra8571 in https://github.com/ollama/ollama/pull/20368 * mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in https://github.com/ollama/ollama/pull/20343 * docs: add missing fields to...
-
-github · github-actions[bot] · Dec 14, 20:48
-
-**背景**: 项目 ollama/ollama 发布 v0.40.23-rc0。
-
-**标签**: `#inference`, `#open-source`
-
----
-
-<a id="item-18"></a>
-## [ggml-org/llama.cpp released b13335](https://github.com/ggml-org/llama.cpp/releases/tag/b13335) ⭐️ 7.4/10
-
-原文摘要：metal : fix the FA kv_rows gather for head sizes that are not multiples of 16 (#34789) The kv_rows gather kernel copied each K/V row in chunks of 4 x T4 over the flat (head, dim) space. A chunk that spanned a head boundary copied only the elements of the first head and the next chunk started past the boundary, so...
-
-github · github-actions[bot] · Dec 15, 15:10
-
-**背景**: 项目 ggml-org/llama.cpp 发布 b13335。
-
-**标签**: `#inference`, `#open-source`
-
----
-
-<a id="item-19"></a>
-## [ggml-org/llama.cpp released b13334](https://github.com/ggml-org/llama.cpp/releases/tag/b13334) ⭐️ 7.4/10
-
-原文摘要：spec : drop the draft sampler for Markov-context DSpark drafts and the draw chain for greedy ones (#34340) * spec : drop the draft sampler for Markov-context DSpark drafts and the draw chain for greedy ones * spec : keep the sampled DSpark readback as on master --------- Co-authored-by: praneshgo **Website:** -...
-
-github · github-actions[bot] · Dec 15, 14:51
-
-**背景**: 项目 ggml-org/llama.cpp 发布 b13334。
-
-**标签**: `#inference`, `#open-source`
-
----
-
-<a id="item-20"></a>
-## [ggml-org/llama.cpp released b13333](https://github.com/ggml-org/llama.cpp/releases/tag/b13333) ⭐️ 7.4/10
-
-原文摘要：sycl : fix sigmoid, hardsigmoid, silu, hardswish in test-backend-ops (#34459) - Eliminate excessive casting of types, and repeated rounding for sigmoid, hardsigmoid. - Unify sigmoid, hardsigmoid, silu, and hardswish, consistent usage of `static_cast ` rather than C-style casting - Simplify expressions by using...
-
-github · github-actions[bot] · Dec 15, 14:31
-
-**背景**: 项目 ggml-org/llama.cpp 发布 b13333。
-
-**标签**: `#inference`, `#open-source`
-
----
-
-<a id="item-21"></a>
-## [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/) ⭐️ 7.4/10
-
-原文摘要：AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute,...
-
-rss · Simon Willison · Dec 14, 23:01
-
-**背景**: 来自 Simon Willison 的最新内容。
-
-**标签**: `#ai-engineering`
-
----
-
 <a id="item-22"></a>
-## [sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/) ⭐️ 7.4/10
+## [ggml-org/llama.cpp released b13363](https://github.com/ggml-org/llama.cpp/releases/tag/b13363) ⭐️ 7.4/10
 
-原文摘要：Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback. You can use this to inspect or modify the replacement table after the rows have been copied but before it takes the place of the original. ( #1064 ) That feature was suggested by GPT-6.3 Astra to help resolve an edge...
+原文摘要：metal : support BF16 dst_type for im2col (#34283) Instantiate kernel_im2col/kernel_im2col_ext with bfloat (guarded by GGML_METAL_HAS_BF16) and accept GGML_TYPE_BF16 in supports_op and the pipeline assert. Add a CPU BF16 reference so test-backend-ops can compare, plus BF16 dst test cases covering both kernels....
 
-rss · Simon Willison · Dec 14, 22:41
+github · github-actions[bot] · Dec 16, 09:58
 
-**背景**: 来自 Simon Willison 的最新内容。
+**背景**: 项目 ggml-org/llama.cpp 发布 b13363。
 
-**标签**: `#ai-engineering`
+**标签**: `#inference`, `#open-source`
 
 ---
 
 <a id="item-23"></a>
-## [google-gemini/gemini-cli released v0.75.0-nightly.20261215.ga637190d5](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-nightly.20261215.ga637190d5) ⭐️ 7.3/10
+## [ggml-org/llama.cpp released b13362](https://github.com/ggml-org/llama.cpp/releases/tag/b13362) ⭐️ 7.4/10
 
-原文摘要：## What's Changed * fix(core): show either exit code or signal in list_background_processes by @luisfelipe-alt in https://github.com/google-gemini/gemini-cli/pull/30802 * fix(core): validate base64 options and paths in command safety by @jvargassanchez-dot in https://github.com/google-gemini/gemini-cli/pull/30738 *...
+原文摘要：ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) (#34215) * ggml : BF16 for SSM_CONV and the q, k, v of GATED_DELTA_NET (CPU, CUDA) * ggml : SSM_CONV result type follows the input (F16 keeps F32), OpenVINO rejects BF16 GDN through the native-state check, asserts * ggml : SSM_CONV result takes...
 
-github · gemini-cli-robot · Dec 15, 01:21
+github · github-actions[bot] · Dec 16, 09:44
 
-**背景**: 项目 google-gemini/gemini-cli 发布 v0.75.0-nightly.20261215.ga637190d5。
+**背景**: 项目 ggml-org/llama.cpp 发布 b13362。
 
-**标签**: `#model`, `#open-source`
+**标签**: `#inference`, `#open-source`
 
 ---
 
 <a id="item-24"></a>
-## [google-gemini/gemini-cli released v0.74.0-preview.1](https://github.com/google-gemini/gemini-cli/releases/tag/v0.74.0-preview.1) ⭐️ 7.3/10
+## [ggml-org/llama.cpp released b13361](https://github.com/ggml-org/llama.cpp/releases/tag/b13361) ⭐️ 7.4/10
 
-原文摘要：## What's Changed * fix(patch): cherry-pick 35ffa2f to release/v0.74.0-preview.0-pr-30711 to patch version v0.74.0-preview.0 and create version 0.74.0-preview.1 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30836 **Full Changelog**:...
+原文摘要：cuda : fuse a BF16 residual into MMVQ/MMVF (#33381) * cuda : fuse a BF16 residual into MMVQ/MMVF * cuda : read a BF16 bias through x_bias with a runtime type check, drop x_res **Website:** - **Attestations:** - **macOS/iOS:** - macOS Apple Silicon (arm64) - macOS Apple Silicon (arm64, KleidiAI enabled) DISABLED -...
 
-github · gemini-cli-robot · Dec 15, 00:47
+github · github-actions[bot] · Dec 16, 06:00
 
-**背景**: 项目 google-gemini/gemini-cli 发布 v0.74.0-preview.1。
+**背景**: 项目 ggml-org/llama.cpp 发布 b13361。
+
+**标签**: `#inference`, `#open-source`
+
+---
+
+<a id="item-25"></a>
+## [google-gemini/gemini-cli released v0.76.0-nightly.20261216.g92fd5619b](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b) ⭐️ 7.3/10
+
+原文摘要：## What's Changed * Changelog for v0.75.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30852 * Changelog for v0.74.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30853 * chore(release): bump version to 0.76.0-nightly.20261215.ga637190d5 by...
+
+github · gemini-cli-robot · Dec 16, 01:12
+
+**背景**: 项目 google-gemini/gemini-cli 发布 v0.76.0-nightly.20261216.g92fd5619b。
 
 **标签**: `#model`, `#open-source`
 
 ---
 
-<a id="item-25"></a>
-## [COOP$^2$: Defining, Observing, and Repairing Cooperation in LLM Multi-Agent Systems](https://arxiv.org/abs/2603.00349) ⭐️ 7.0/10
-
-原文摘要：arXiv:2603.00349v3 Announce Type: replace Abstract: Many complex tasks require extended effort, diverse capabilities, or coordinated actions beyond what a single agent can provide. However, simply adding more agents does not guarantee better performance, as effective cooperation depends on how agents interact with...
-
-rss · arXiv cs.AI · Dec 15, 05:00
-
-**背景**: 来自 arXiv cs.AI 的最新内容。
-
-**标签**: `#agent`, `#model`, `#inference`, `#research`
-
----
-
 <a id="item-26"></a>
-## [ProvenanceGuard: Source-Aware Factuality Verification for MCP-Based LLM Agents](https://arxiv.org/abs/2606.18037) ⭐️ 7.0/10
+## [google-gemini/gemini-cli released v0.75.0-preview.0](https://github.com/google-gemini/gemini-cli/releases/tag/v0.75.0-preview.0) ⭐️ 7.3/10
 
-原文摘要：arXiv:2606.18037v4 Announce Type: replace-cross Abstract: Tool-using LLM agents increasingly use the Model Context Protocol (MCP) to answer from heterogeneous evidence sources, including search, APIs, databases, clinical records, and formulary tools. Standard factuality metrics usually test whether an answer is...
+原文摘要：## What's Changed * chore(release): bump version to 0.75.0-nightly.20261208.g47337ee16 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30695 * Changelog for v0.74.0-preview.0 by @gemini-cli-robot in https://github.com/google-gemini/gemini-cli/pull/30693 * Changelog for v0.73.0 by...
 
-rss · arXiv cs.CL · Dec 15, 05:00
+github · gemini-cli-robot · Dec 15, 21:05
 
-**背景**: 来自 arXiv cs.CL 的最新内容。
+**背景**: 项目 google-gemini/gemini-cli 发布 v0.75.0-preview.0。
 
-**标签**: `#mcp`, `#agent`, `#model`, `#research`
+**标签**: `#model`, `#open-source`
 
 ---
 
 <a id="item-27"></a>
-## [Parallelizing Tool Execution and LLM Generation for Low-Latency Agent Serving](https://arxiv.org/abs/2603.18897) ⭐️ 7.0/10
+## [Can AI models think creatively? Scientists fed them fake universes to find out](https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/) ⭐️ 7.2/10
 
-原文摘要：arXiv:2603.18897v4 Announce Type: replace-cross Abstract: LLM-powered agents execute tasks through a sequential loop of model generation and tool execution. Existing serving systems treat tool calls as external pauses between LLM requests, leaving tool latency exposed on the critical path and scheduling returning...
+原文摘要：Can AI models think creatively? Scientists fed them fake universes to find out
 
-rss · arXiv cs.AI · Dec 15, 05:00
+hackernews · jonbaer · Dec 16, 01:02 · [社区讨论](https://news.ycombinator.com/item?id=50913292)
 
-**背景**: 来自 arXiv cs.AI 的最新内容。
+**社区讨论**: 社区热度 69，讨论 71 条。
 
-**标签**: `#agent`, `#model`, `#inference`, `#research`
+**标签**: `#model`
 
 ---
 
 <a id="item-28"></a>
 ## [SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling](https://arxiv.org/abs/2607.08565) ⭐️ 7.0/10
 
-原文摘要：arXiv:2607.08565v3 Announce Type: replace-cross Abstract: LLM scheduling is critical to serving, yet how well existing designs fit agentic serving--where agents, not humans, issue the requests--remains unclear. Agents shift the workload in two ways: they consume many more tokens than humans, so the cluster must...
+原文摘要：arXiv:2607.08565v4 Announce Type: replace-cross Abstract: LLM scheduling is critical to serving, yet how well existing designs fit agentic serving--where agents, not humans, issue the requests--remains unclear. Agents shift the workload in two ways: they consume many more tokens than humans, so the cluster must...
 
-rss · arXiv cs.AI · Dec 15, 05:00
+rss · arXiv cs.AI · Dec 16, 05:00
+
+**背景**: 来自 arXiv cs.AI 的最新内容。
+
+**标签**: `#agent`, `#model`, `#inference`, `#research`
+
+---
+
+<a id="item-29"></a>
+## [SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents](https://arxiv.org/abs/2612.12436) ⭐️ 7.0/10
+
+原文摘要：arXiv:2612.12436v2 Announce Type: replace-cross Abstract: Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block attacks at a marked cost...
+
+rss · arXiv cs.AI · Dec 16, 05:00
 
 **背景**: 来自 arXiv cs.AI 的最新内容。
 
